@@ -11,4 +11,8 @@ An example is the 2022-2023 table that holds all invoices created and updated th
 ![Sample `'2022-2023'` table](https://github.com/superkor/Invoice-Program-V2/blob/main/images/2022-2023_table.png)
 
 
-The Program will generate a date-session dictionary between client and server in the form of: `sessionData = {<date1>: {'sessions': {'session0': {'type': <sessionType>, 'amount': <sessionAmount>}}, 'cover': <coachName>}}, <date2>: {...}, ...}`. However, the invoice dictionary (containing other information like season, month, name, etc), will be in the form of `{"season": <season>, "month": <month>, "name": <name>, "comments": <comments>, "sessions": sessionData}`
+The Program will generate a date-session dictionary between client and server in the form of: `sessionData = {<date1>: {'sessions': {'session0': {'type': <sessionType>, 'amount': <sessionAmount>}}, 'cover': <coachName>}}, <date2>: {...}, ...}`. However, the invoice dictionary (containing other information like season, month, name, etc), will be in the form of `{"season": <season>, "month": <month>, "name": <name>, "comments": <comments>, "sessions": sessionData}`.
+
+Dates are in the form of `YYYY-MM-DD`.
+
+>Note: If for a particular day, the user wasn't covering someone (the "Covering?" checkbox wasn't selected during the creation of the invoice or in the invoice there wasn't a "Covering" line in the timesheet), `<coachName>` value in the dictionary will be `''`.
